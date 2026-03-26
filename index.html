@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Happy Birthday Binu John 🎂</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- Soft background orbs -->
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-2"></div>
+  <div class="bg-orb orb-3"></div>
+
+  <!-- Floating particles canvas -->
+  <canvas id="particles"></canvas>
+
+  <!-- Floating balloons -->
+  <div class="balloons" aria-hidden="true">
+    <div class="balloon b1">🎈</div>
+    <div class="balloon b2">🎈</div>
+    <div class="balloon b3">🎈</div>
+    <div class="balloon b4">🎈</div>
+  </div>
+
+  <!-- Main content -->
+  <main class="page">
+
+    <!-- Header / Hero -->
+    <header class="hero fade-in" style="--delay:.1s">
+      <p class="eyebrow">✦ A Special Celebration ✦</p>
+      <h1 class="heading">
+        Happy Birthday<br/>
+        <span class="name-gradient">Binu John</span>
+      </h1>
+    </header>
+
+    <!-- Profile image -->
+    <section class="profile fade-in" style="--delay:.35s" aria-label="Profile">
+      <div class="avatar-ring">
+        <div class="avatar-img">
+          <img
+            src="https://api.dicebear.com/9.x/adventurer/svg?seed=BinuJohn&backgroundColor=ffd5dc"
+            alt="Binu John"
+            width="160" height="160"
+          />
+        </div>
+        <div class="avatar-badge">🎂</div>
+      </div>
+    </section>
+
+    <!-- Birthday message -->
+    <section class="message fade-in" style="--delay:.55s" aria-label="Birthday message">
+      <div class="message-card">
+        <p class="message-text">
+          On this wonderful day, we celebrate <em>you</em> — your warmth, your laughter,
+          and the light you bring into every room you enter.
+        </p>
+        <p class="message-text">
+          May this year be filled with quiet joys, grand adventures,
+          and every dream you've been quietly holding close.
+          You deserve nothing less than extraordinary.
+        </p>
+        <p class="message-signature">Here's to you, Binu. 🥂</p>
+      </div>
+    </section>
+
+    <!-- Interactive buttons -->
+    <section class="actions fade-in" style="--delay:.75s">
+      <!-- Surprise button -->
+      <button class="btn-surprise" id="surpriseBtn" aria-expanded="false">
+        <span class="btn-icon">🎁</span> Click for a Surprise
+      </button>
+
+      <!-- Music toggle -->
+      <button class="btn-music" id="musicBtn" aria-label="Toggle background music" title="Toggle music">
+        <span id="musicIcon">♪</span>
+      </button>
+    </section>
+
+    <!-- Hidden surprise message -->
+    <div class="surprise-box" id="surpriseBox" aria-live="polite" aria-hidden="true">
+      <div class="surprise-inner">
+        <p class="surprise-emoji">🌟</p>
+        <p class="surprise-msg">
+          "The best is yet to come — and it's coming for <strong>you</strong>,
+          Binu John. Happy, happy birthday!"
+        </p>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer fade-in" style="--delay:.95s">
+      <p>With love <span class="heart">❤️</span></p>
+      <p class="footer-sub">Wishing you all the happiness in the world</p>
+    </footer>
+
+  </main>
+
+  <!-- Hidden audio (royalty-free birthday tone — silent fallback) -->
+  <audio id="bgMusic" loop>
+    <!-- Add your own .mp3 src here -->
+    <source src="" type="audio/mpeg"/>
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
